@@ -1,3 +1,4 @@
+# Scans .github/workflows/ (added in #5).
 version: 2
 updates:
   - package-ecosystem: "github-actions"
