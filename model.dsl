@@ -80,6 +80,8 @@ workspace "lucOS estate" "Generated C4 model — DO NOT EDIT BY HAND" {
         lucos_dns -> lucos_loganne "emits dns_config_changed"
         lucos_eolas -> lucos_loganne "emits itemCreated"
         lucos_eolas -> lucos_loganne "emits itemUpdated"
+        lucos_images -> lucos_loganne "emits imageAdded"
+        lucos_images -> lucos_loganne "emits imageDeleted"
         lucos_media_import -> lucos_loganne "emits import"
         lucos_media_manager -> lucos_loganne "emits collectionSwitch"
         lucos_media_manager -> lucos_loganne "emits deviceSwitch"
