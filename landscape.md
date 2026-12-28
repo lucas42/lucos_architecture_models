@@ -64,7 +64,10 @@ flowchart LR
   lucos_media_manager -.deviceSwitch.-> lucos_loganne
   lucos_media_manager -.fetchTracks.-> lucos_loganne
   lucos_media_metadata_api -.albumCreated.-> lucos_loganne
+  lucos_media_metadata_api -.albumUpdated.-> lucos_loganne
   lucos_media_metadata_api -.artistCreated.-> lucos_loganne
+  lucos_media_metadata_api -.artistMerged.-> lucos_loganne
+  lucos_media_metadata_api -.artistUpdated.-> lucos_loganne
   lucos_media_metadata_api -.collectionCreated.-> lucos_loganne
   lucos_media_metadata_api -.collectionUpdated.-> lucos_loganne
   lucos_media_metadata_api -.trackAdded.-> lucos_loganne
