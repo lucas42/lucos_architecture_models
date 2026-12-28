@@ -16,6 +16,7 @@ workspace "lucOS estate" "Generated C4 model — DO NOT EDIT BY HAND" {
         lucos_docker_mirror = softwareSystem "lucos_docker_mirror" "docker.l42.eu"
         lucos_eolas = softwareSystem "lucos_eolas" "eolas.l42.eu"
         lucos_firewall = softwareSystem "lucos_firewall" "(no public domain)"
+        lucos_images = softwareSystem "lucos_images" "images.l42.eu"
         lucos_locations = softwareSystem "lucos_locations" "locations.l42.eu"
         lucos_loganne = softwareSystem "lucos_loganne" "loganne.l42.eu"
         lucos_mail = softwareSystem "lucos_mail" "mail.l42.eu"
