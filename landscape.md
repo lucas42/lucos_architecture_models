@@ -11,6 +11,7 @@ flowchart LR
   lucos_deploy_orb["lucos_deploy_orb"]
   lucos_dns["lucos_dns"]
   lucos_eolas["lucos_eolas"]
+  lucos_images["lucos_images"]
   lucos_loganne["lucos_loganne"]
   lucos_media_import["lucos_media_import"]
   lucos_media_manager["lucos_media_manager"]
@@ -56,6 +57,8 @@ flowchart LR
   lucos_dns -.dns_config_changed.-> lucos_loganne
   lucos_eolas -.itemCreated.-> lucos_loganne
   lucos_eolas -.itemUpdated.-> lucos_loganne
+  lucos_images -.imageAdded.-> lucos_loganne
+  lucos_images -.imageDeleted.-> lucos_loganne
   lucos_media_import -.import.-> lucos_loganne
   lucos_media_manager -.collectionSwitch.-> lucos_loganne
   lucos_media_manager -.deviceSwitch.-> lucos_loganne
