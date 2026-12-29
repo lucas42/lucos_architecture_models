@@ -29,6 +29,8 @@ flowchart LR
   lucos_backups --> lucos_configy
   lucos_media_metadata_manager --> lucos_media_metadata_api
   lucos_media_seinn --> lucos_media_manager
+  lucos_media_weightings --> lucos_media_metadata_api
+  lucos_media_weightings --> lucos_time
   lucos_time --> lucos_contacts
   lucos_time --> lucos_eolas
   %% async producers (dotted, → loganne)
