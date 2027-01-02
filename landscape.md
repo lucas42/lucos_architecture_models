@@ -57,6 +57,7 @@ flowchart LR
   lucos_dns -.dns_config_changed.-> lucos_loganne
   lucos_eolas -.itemCreated.-> lucos_loganne
   lucos_eolas -.itemUpdated.-> lucos_loganne
+  lucos_eolas -.testEvent.-> lucos_loganne
   lucos_images -.imageAdded.-> lucos_loganne
   lucos_images -.imageDeleted.-> lucos_loganne
   lucos_media_import -.import.-> lucos_loganne
